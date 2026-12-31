@@ -74,7 +74,19 @@ export function HeroSection() {
               <span className="mono-tag">Philippines (PH)</span>
             </div>
             <div className="hero-meta-item">
-              <span className="hero-meta-val">BulSU Tools</span>
+              <a
+                href="https://bulsu.tools/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hero-meta-val"
+                style={{
+                  textDecoration: 'underline',
+                  textUnderlineOffset: '4px',
+                  textDecorationColor: 'var(--accent-border)',
+                }}
+              >
+                BulSU Tools ↗
+              </a>
               <span className="mono-tag">Partner Community</span>
             </div>
           </div>
