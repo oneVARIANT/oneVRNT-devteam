@@ -9,6 +9,7 @@ import {
   XIcon,
 } from './Icons';
 import { IosSheet } from './IosSheet';
+import { OrgCarousel } from './OrgCarousel';
 import { type MemberLinkEntry, TeamMemberCard } from './TeamMemberCard';
 
 const AVATAR_GRADIENTS: Record<TeamMemberId, string> = {
@@ -75,6 +76,8 @@ export function TeamSection() {
             />
           ))}
         </div>
+
+        <OrgCarousel />
       </div>
 
       <IosSheet
