@@ -127,7 +127,15 @@ export function TeamSection() {
               <div className="mono-muted" style={{ marginBottom: 6 }}>
                 BIOGRAPHY
               </div>
-              <p className="team-bio" style={{ lineHeight: 1.65 }}>
+              <p
+                className="ios-sheet-bio"
+                style={{
+                  margin: 0,
+                  color: 'var(--text-secondary)',
+                  fontSize: '0.95rem',
+                  lineHeight: 1.65,
+                }}
+              >
                 {selectedMember.bio}
               </p>
             </div>

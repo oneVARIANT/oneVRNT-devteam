@@ -120,7 +120,15 @@ export function AccomplishmentsSection() {
               <div className="mono-muted" style={{ marginBottom: 6 }}>
                 OVERVIEW
               </div>
-              <p className="accomplishment-summary" style={{ lineHeight: 1.65 }}>
+              <p
+                className="ios-sheet-bio"
+                style={{
+                  margin: 0,
+                  color: 'var(--text-secondary)',
+                  fontSize: '0.95rem',
+                  lineHeight: 1.65,
+                }}
+              >
                 {selectedItem.summary}
               </p>
             </div>
